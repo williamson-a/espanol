@@ -1,80 +1,30 @@
 {
-  "date": "2026-11-08",
+  "date": "2026-11-20",
   "competition": "La Liga",
-  "generatedAt": "2026-11-09T15:39:31.471Z",
+  "generatedAt": "2026-11-21T14:25:16.302Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-11-08-elche-real-betis",
-      "home": "Elche",
-      "away": "Real Betis",
+      "id": "2026-11-20-athletic-espanyol",
+      "home": "Athletic",
+      "away": "Espanyol",
       "score": {
         "home": 0,
-        "away": 2
+        "away": 1
       },
-      "matchday": 12,
+      "matchday": 13,
       "sentences": [
         {
-          "es": "Elche juega contra Real Betis hoy.",
-          "en": "Elche plays against Real Betis today."
+          "es": "Athletic juega en casa contra Espanyol.",
+          "en": "Athletic plays at home against Espanyol."
         },
         {
-          "es": "Real Betis marca dos goles.",
-          "en": "Real Betis scores two goals."
+          "es": "Espanyol marca un gol en el partido.",
+          "en": "Espanyol scores one goal in the match."
         },
         {
-          "es": "Real Betis gana el partido.",
-          "en": "Real Betis wins the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "contra",
-          "en": "against"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-08-real-sociedad-rayo-vallecano",
-      "home": "Real Sociedad",
-      "away": "Rayo Vallecano",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "matchday": 12,
-      "sentences": [
-        {
-          "es": "Real Sociedad juega contra Rayo Vallecano.",
-          "en": "Real Sociedad plays against Rayo Vallecano."
-        },
-        {
-          "es": "Real Sociedad marca un gol.",
-          "en": "Real Sociedad scores one goal."
-        },
-        {
-          "es": "Real Sociedad gana el partido.",
-          "en": "Real Sociedad wins the match."
+          "es": "Espanyol gana el partido cero a uno.",
+          "en": "Espanyol wins the match zero to one."
         }
       ],
       "wordBank": [
@@ -93,152 +43,6 @@
         {
           "es": "el gol",
           "en": "the goal"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-08-celta-levante",
-      "home": "Celta",
-      "away": "Levante",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "matchday": 12,
-      "sentences": [
-        {
-          "es": "Celta juega contra Levante hoy.",
-          "en": "Celta plays against Levante today."
-        },
-        {
-          "es": "El marcador es cero a cero.",
-          "en": "The score is zero to zero."
-        },
-        {
-          "es": "Celta y Levante empatan en el partido.",
-          "en": "Celta and Levante draw in the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "el marcador",
-          "en": "the score"
-        },
-        {
-          "es": "empatar",
-          "en": "to draw"
-        },
-        {
-          "es": "contra",
-          "en": "against"
-        },
-        {
-          "es": "cero",
-          "en": "zero"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-08-villarreal-getafe",
-      "home": "Villarreal",
-      "away": "Getafe",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "matchday": 12,
-      "sentences": [
-        {
-          "es": "Villarreal juega contra Getafe.",
-          "en": "Villarreal plays against Getafe."
-        },
-        {
-          "es": "Villarreal marca dos goles.",
-          "en": "Villarreal scores two goals."
-        },
-        {
-          "es": "Villarreal gana el partido.",
-          "en": "Villarreal wins the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        },
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar contra",
-          "en": "to play against"
-        },
-        {
-          "es": "dos",
-          "en": "two"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-08-atleti-barca",
-      "home": "Atleti",
-      "away": "Barça",
-      "score": {
-        "home": 1,
-        "away": 2
-      },
-      "matchday": 12,
-      "sentences": [
-        {
-          "es": "Atleti juega en casa contra Barça.",
-          "en": "Atleti plays at home against Barça."
-        },
-        {
-          "es": "Atleti marca un gol y Barça marca dos goles.",
-          "en": "Atleti scores one goal and Barça scores two goals."
-        },
-        {
-          "es": "Barça gana el partido.",
-          "en": "Barça wins the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
         },
         {
           "es": "ganar",
