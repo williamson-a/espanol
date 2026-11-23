@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "competition": "La Liga",
-  "generatedAt": "2026-11-22T14:18:58.883Z",
+  "generatedAt": "2026-11-23T17:42:05.671Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-11-21-alaves-deportivo",
-      "home": "Alavés",
-      "away": "Deportivo",
+      "id": "2026-11-22-barca-villarreal",
+      "home": "Barça",
+      "away": "Villarreal",
       "score": {
         "home": 3,
-        "away": 1
+        "away": 2
       },
       "matchday": 13,
       "sentences": [
         {
-          "es": "Alavés juega contra Deportivo en casa.",
-          "en": "Alavés plays against Deportivo at home."
+          "es": "Barcelona juega contra Villarreal en casa.",
+          "en": "Barcelona plays against Villarreal at home."
         },
         {
-          "es": "Alavés marca tres goles y Deportivo marca uno.",
-          "en": "Alavés scores three goals and Deportivo scores one."
+          "es": "Barcelona marca tres goles y Villarreal marca dos.",
+          "en": "Barcelona scores three goals and Villarreal scores two."
         },
         {
-          "es": "Alavés gana el partido.",
-          "en": "Alavés wins the match."
+          "es": "Barcelona gana el partido.",
+          "en": "Barcelona wins the match."
         }
       ],
       "wordBank": [
@@ -55,32 +55,40 @@
       ]
     },
     {
-      "id": "2026-11-21-rayo-vallecano-valencia",
-      "home": "Rayo Vallecano",
-      "away": "Valencia",
+      "id": "2026-11-22-santander-real-sociedad",
+      "home": "Santander",
+      "away": "Real Sociedad",
       "score": {
-        "home": 0,
-        "away": 1
+        "home": 3,
+        "away": 2
       },
       "matchday": 13,
       "sentences": [
         {
-          "es": "Rayo Vallecano juega contra Valencia hoy.",
-          "en": "Rayo Vallecano plays against Valencia today."
+          "es": "Santander juega contra Real Sociedad.",
+          "en": "Santander plays against Real Sociedad."
         },
         {
-          "es": "Valencia marca un gol en el partido.",
-          "en": "Valencia scores one goal in the match."
+          "es": "Santander marca tres goles y Real Sociedad marca dos.",
+          "en": "Santander scores three goals and Real Sociedad scores two."
         },
         {
-          "es": "Valencia gana el partido cero a uno.",
-          "en": "Valencia wins the match zero to one."
+          "es": "Santander gana el partido.",
+          "en": "Santander wins the match."
         }
       ],
       "wordBank": [
         {
           "es": "el partido",
           "en": "the match"
+        },
+        {
+          "es": "jugar",
+          "en": "to play"
+        },
+        {
+          "es": "contra",
+          "en": "against"
         },
         {
           "es": "marcar",
@@ -93,91 +101,33 @@
         {
           "es": "ganar",
           "en": "to win"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
         }
       ]
     },
     {
-      "id": "2026-11-21-sevilla-fc-real-betis",
-      "home": "Sevilla FC",
-      "away": "Real Betis",
+      "id": "2026-11-22-osasuna-malaga",
+      "home": "Osasuna",
+      "away": "Málaga",
       "score": {
         "home": 1,
-        "away": 1
+        "away": 0
       },
       "matchday": 13,
       "sentences": [
         {
-          "es": "Sevilla FC juega contra Real Betis hoy.",
-          "en": "Sevilla FC plays against Real Betis today."
+          "es": "Osasuna juega contra Málaga hoy.",
+          "en": "Osasuna plays against Málaga today."
         },
         {
-          "es": "Sevilla marca un gol y Betis marca un gol.",
-          "en": "Sevilla scores one goal and Betis scores one goal."
+          "es": "Osasuna marca un gol en el partido.",
+          "en": "Osasuna scores one goal in the match."
         },
         {
-          "es": "El partido termina en empate uno a uno.",
-          "en": "The match ends in a tie one to one."
+          "es": "Osasuna gana el partido uno a cero.",
+          "en": "Osasuna wins the match one to zero."
         }
       ],
       "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "el empate",
-          "en": "the tie"
-        },
-        {
-          "es": "terminar",
-          "en": "to end"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-real-madrid-celta",
-      "home": "Real Madrid",
-      "away": "Celta",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "matchday": 13,
-      "sentences": [
-        {
-          "es": "Real Madrid juega contra Celta.",
-          "en": "Real Madrid plays against Celta."
-        },
-        {
-          "es": "Real Madrid marca dos goles.",
-          "en": "Real Madrid scores two goals."
-        },
-        {
-          "es": "Real Madrid gana el partido.",
-          "en": "Real Madrid wins the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
         {
           "es": "jugar",
           "en": "to play"
@@ -193,6 +143,60 @@
         {
           "es": "ganar",
           "en": "to win"
+        },
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
+        {
+          "es": "contra",
+          "en": "against"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22-getafe-atleti",
+      "home": "Getafe",
+      "away": "Atleti",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "matchday": 13,
+      "sentences": [
+        {
+          "es": "Getafe juega contra Atlético Madrid.",
+          "en": "Getafe plays against Atlético Madrid."
+        },
+        {
+          "es": "Atlético Madrid marca tres goles.",
+          "en": "Atlético Madrid scores three goals."
+        },
+        {
+          "es": "Atlético Madrid gana el partido.",
+          "en": "Atlético Madrid wins the match."
+        }
+      ],
+      "wordBank": [
+        {
+          "es": "el gol",
+          "en": "the goal"
+        },
+        {
+          "es": "marcar",
+          "en": "to score"
+        },
+        {
+          "es": "ganar",
+          "en": "to win"
+        },
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
+        {
+          "es": "jugar",
+          "en": "to play"
         },
         {
           "es": "contra",
