@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-27",
   "competition": "La Liga",
-  "generatedAt": "2026-11-24T17:13:34.443Z",
+  "generatedAt": "2026-11-28T15:16:02.255Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-11-23-levante-elche",
+      "id": "2026-11-27-levante-santander",
       "home": "Levante",
-      "away": "Elche",
+      "away": "Santander",
       "score": {
         "home": 1,
-        "away": 1
+        "away": 3
       },
-      "matchday": 13,
+      "matchday": 14,
       "sentences": [
         {
-          "es": "Levante juega contra Elche hoy.",
-          "en": "Levante plays against Elche today."
+          "es": "Levante juega contra Santander en casa.",
+          "en": "Levante plays against Santander at home."
         },
         {
-          "es": "Levante marca un gol. Elche marca un gol.",
-          "en": "Levante scores one goal. Elche scores one goal."
+          "es": "Santander marca tres goles y Levante marca uno.",
+          "en": "Santander scores three goals and Levante scores one."
         },
         {
-          "es": "El partido termina en empate.",
-          "en": "The match ends in a draw."
+          "es": "Santander gana el partido tres a uno.",
+          "en": "Santander wins the match three to one."
         }
       ],
       "wordBank": [
@@ -41,16 +41,16 @@
           "en": "to score"
         },
         {
+          "es": "ganar",
+          "en": "to win"
+        },
+        {
           "es": "el partido",
           "en": "the match"
         },
         {
-          "es": "terminar",
-          "en": "to end"
-        },
-        {
-          "es": "el empate",
-          "en": "the draw"
+          "es": "contra",
+          "en": "against"
         }
       ]
     }
