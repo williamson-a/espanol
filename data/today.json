@@ -1,33 +1,37 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "competition": "La Liga",
-  "generatedAt": "2026-11-28T15:16:02.255Z",
+  "generatedAt": "2026-11-29T15:17:47.218Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-11-27-levante-santander",
-      "home": "Levante",
-      "away": "Santander",
+      "id": "2026-11-28-real-betis-rayo-vallecano",
+      "home": "Real Betis",
+      "away": "Rayo Vallecano",
       "score": {
-        "home": 1,
-        "away": 3
+        "home": 0,
+        "away": 1
       },
       "matchday": 14,
       "sentences": [
         {
-          "es": "Levante juega contra Santander en casa.",
-          "en": "Levante plays against Santander at home."
+          "es": "Real Betis juega en casa hoy.",
+          "en": "Real Betis plays at home today."
         },
         {
-          "es": "Santander marca tres goles y Levante marca uno.",
-          "en": "Santander scores three goals and Levante scores one."
+          "es": "Rayo Vallecano marca un gol.",
+          "en": "Rayo Vallecano scores one goal."
         },
         {
-          "es": "Santander gana el partido tres a uno.",
-          "en": "Santander wins the match three to one."
+          "es": "Rayo Vallecano gana el partido.",
+          "en": "Rayo Vallecano wins the match."
         }
       ],
       "wordBank": [
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
         {
           "es": "jugar",
           "en": "to play"
@@ -45,8 +49,154 @@
           "en": "to win"
         },
         {
+          "es": "en casa",
+          "en": "at home"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-malaga-athletic",
+      "home": "Málaga",
+      "away": "Athletic",
+      "score": {
+        "home": 3,
+        "away": 4
+      },
+      "matchday": 14,
+      "sentences": [
+        {
+          "es": "Málaga juega en casa contra Athletic.",
+          "en": "Málaga plays at home against Athletic."
+        },
+        {
+          "es": "Málaga marca tres goles y Athletic marca cuatro.",
+          "en": "Málaga scores three goals and Athletic scores four."
+        },
+        {
+          "es": "Athletic gana el partido tres a cuatro.",
+          "en": "Athletic wins the match three to four."
+        }
+      ],
+      "wordBank": [
+        {
           "es": "el partido",
           "en": "the match"
+        },
+        {
+          "es": "jugar",
+          "en": "to play"
+        },
+        {
+          "es": "marcar",
+          "en": "to score"
+        },
+        {
+          "es": "el gol",
+          "en": "the goal"
+        },
+        {
+          "es": "ganar",
+          "en": "to win"
+        },
+        {
+          "es": "contra",
+          "en": "against"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-elche-atleti",
+      "home": "Elche",
+      "away": "Atleti",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "matchday": 14,
+      "sentences": [
+        {
+          "es": "Elche juega en casa contra Atleti.",
+          "en": "Elche plays at home against Atleti."
+        },
+        {
+          "es": "Elche marca dos goles y Atleti marca tres goles.",
+          "en": "Elche scores two goals and Atleti scores three goals."
+        },
+        {
+          "es": "Atleti gana el partido.",
+          "en": "Atleti wins the match."
+        }
+      ],
+      "wordBank": [
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
+        {
+          "es": "jugar",
+          "en": "to play"
+        },
+        {
+          "es": "marcar",
+          "en": "to score"
+        },
+        {
+          "es": "el gol",
+          "en": "the goal"
+        },
+        {
+          "es": "ganar",
+          "en": "to win"
+        },
+        {
+          "es": "en casa",
+          "en": "at home"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28-real-madrid-alaves",
+      "home": "Real Madrid",
+      "away": "Alavés",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "matchday": 14,
+      "sentences": [
+        {
+          "es": "Real Madrid juega contra Alavés.",
+          "en": "Real Madrid plays against Alavés."
+        },
+        {
+          "es": "Real Madrid marca un gol. Alavés marca dos goles.",
+          "en": "Real Madrid scores one goal. Alavés scores two goals."
+        },
+        {
+          "es": "Alavés gana el partido.",
+          "en": "Alavés wins the match."
+        }
+      ],
+      "wordBank": [
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
+        {
+          "es": "jugar",
+          "en": "to play"
+        },
+        {
+          "es": "marcar",
+          "en": "to score"
+        },
+        {
+          "es": "el gol",
+          "en": "the goal"
+        },
+        {
+          "es": "ganar",
+          "en": "to win"
         },
         {
           "es": "contra",
