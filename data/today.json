@@ -1,106 +1,56 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "competition": "La Liga",
-  "generatedAt": "2026-12-03T06:38:05.848Z",
+  "generatedAt": "2026-12-05T15:22:31.920Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-12-02-real-sociedad-real-madrid",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
+      "id": "2026-12-04-alaves-espanyol",
+      "home": "Alavés",
+      "away": "Espanyol",
       "score": {
-        "home": 0,
-        "away": 4
+        "home": 2,
+        "away": 2
       },
-      "matchday": 23,
+      "matchday": 15,
       "sentences": [
         {
-          "es": "Real Sociedad juega en casa contra Real Madrid.",
-          "en": "Real Sociedad plays at home against Real Madrid."
+          "es": "Alavés juega en casa contra Espanyol.",
+          "en": "Alavés plays at home against Espanyol."
         },
         {
-          "es": "Real Madrid marca cuatro goles.",
-          "en": "Real Madrid scores four goals."
+          "es": "Alavés marca dos goles y Espanyol marca dos goles.",
+          "en": "Alavés scores two goals and Espanyol scores two goals."
         },
         {
-          "es": "Real Madrid gana el partido.",
-          "en": "Real Madrid wins the match."
+          "es": "El partido termina en empate.",
+          "en": "The match ends in a draw."
         }
       ],
       "wordBank": [
         {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
+          "es": "el gol",
+          "en": "the goal"
         },
         {
           "es": "marcar",
           "en": "to score"
         },
         {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
+          "es": "jugar",
+          "en": "to play"
         },
         {
           "es": "en casa",
           "en": "at home"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-02-barca-atleti",
-      "home": "Barça",
-      "away": "Atleti",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "matchday": 23,
-      "sentences": [
-        {
-          "es": "Barcelona juega contra Atlético Madrid.",
-          "en": "Barcelona plays against Atlético Madrid."
         },
-        {
-          "es": "Barcelona marca dos goles y Atlético marca uno.",
-          "en": "Barcelona scores two goals and Atlético scores one."
-        },
-        {
-          "es": "Barcelona gana el partido.",
-          "en": "Barcelona wins the match."
-        }
-      ],
-      "wordBank": [
         {
           "es": "el partido",
           "en": "the match"
         },
         {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        },
-        {
-          "es": "contra",
-          "en": "against"
+          "es": "el empate",
+          "en": "the draw"
         }
       ]
     }
