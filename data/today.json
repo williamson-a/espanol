@@ -1,176 +1,30 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "competition": "La Liga",
-  "generatedAt": "2026-12-07T18:49:08.583Z",
+  "generatedAt": "2026-12-08T17:53:28.673Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-12-06-osasuna-elche",
-      "home": "Osasuna",
-      "away": "Elche",
+      "id": "2026-12-07-sevilla-fc-malaga",
+      "home": "Sevilla FC",
+      "away": "Málaga",
       "score": {
-        "home": 2,
-        "away": 0
-      },
-      "matchday": 15,
-      "sentences": [
-        {
-          "es": "Osasuna juega contra Elche en casa.",
-          "en": "Osasuna plays against Elche at home."
-        },
-        {
-          "es": "Osasuna marca dos goles.",
-          "en": "Osasuna scores two goals."
-        },
-        {
-          "es": "Osasuna gana el partido.",
-          "en": "Osasuna wins the match."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-athletic-real-madrid",
-      "home": "Athletic",
-      "away": "Real Madrid",
-      "score": {
-        "home": 1,
+        "home": 6,
         "away": 1
       },
       "matchday": 15,
       "sentences": [
         {
-          "es": "Athletic juega contra Real Madrid hoy.",
-          "en": "Athletic plays against Real Madrid today."
+          "es": "Sevilla FC juega contra Málaga en casa.",
+          "en": "Sevilla FC plays against Málaga at home."
         },
         {
-          "es": "Athletic marca un gol y Real Madrid marca un gol.",
-          "en": "Athletic scores a goal and Real Madrid scores a goal."
+          "es": "Sevilla marca seis goles y Málaga marca uno.",
+          "en": "Sevilla scores six goals and Málaga scores one."
         },
         {
-          "es": "El partido es un empate.",
-          "en": "The match is a draw."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "contra",
-          "en": "against"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "el empate",
-          "en": "the draw"
-        },
-        {
-          "es": "el partido",
-          "en": "the match"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-getafe-valencia",
-      "home": "Getafe",
-      "away": "Valencia",
-      "score": {
-        "home": 0,
-        "away": 3
-      },
-      "matchday": 15,
-      "sentences": [
-        {
-          "es": "Getafe juega contra Valencia en casa.",
-          "en": "Getafe plays against Valencia at home."
-        },
-        {
-          "es": "Valencia marca tres goles en el partido.",
-          "en": "Valencia scores three goals in the match."
-        },
-        {
-          "es": "Valencia gana el partido tres a cero.",
-          "en": "Valencia wins the match three to zero."
-        }
-      ],
-      "wordBank": [
-        {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
-          "es": "jugar",
-          "en": "to play"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
-        },
-        {
-          "es": "contra",
-          "en": "against"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-06-atleti-real-betis",
-      "home": "Atleti",
-      "away": "Real Betis",
-      "score": {
-        "home": 5,
-        "away": 6
-      },
-      "matchday": 15,
-      "sentences": [
-        {
-          "es": "Atleti juega contra Real Betis hoy.",
-          "en": "Atleti plays against Real Betis today."
-        },
-        {
-          "es": "Atleti marca cinco goles y Real Betis marca seis goles.",
-          "en": "Atleti scores five goals and Real Betis scores six goals."
-        },
-        {
-          "es": "Real Betis gana el partido.",
-          "en": "Real Betis wins the match."
+          "es": "Sevilla gana el partido seis a uno.",
+          "en": "Sevilla wins the match six to one."
         }
       ],
       "wordBank": [
@@ -181,10 +35,6 @@
         {
           "es": "marcar",
           "en": "to score"
-        },
-        {
-          "es": "el partido",
-          "en": "the match"
         },
         {
           "es": "ganar",
@@ -193,6 +43,10 @@
         {
           "es": "jugar",
           "en": "to play"
+        },
+        {
+          "es": "el partido",
+          "en": "the match"
         },
         {
           "es": "contra",
