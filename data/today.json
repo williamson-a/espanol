@@ -1,52 +1,52 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "competition": "La Liga",
-  "generatedAt": "2026-12-08T17:53:28.673Z",
+  "generatedAt": "2026-12-10T22:11:00.421Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-12-07-sevilla-fc-malaga",
-      "home": "Sevilla FC",
-      "away": "Málaga",
+      "id": "2026-12-09-rayo-vallecano-athletic",
+      "home": "Rayo Vallecano",
+      "away": "Athletic",
       "score": {
-        "home": 6,
-        "away": 1
+        "home": 0,
+        "away": 5
       },
-      "matchday": 15,
+      "matchday": 8,
       "sentences": [
         {
-          "es": "Sevilla FC juega contra Málaga en casa.",
-          "en": "Sevilla FC plays against Málaga at home."
+          "es": "Rayo Vallecano juega contra Athletic hoy.",
+          "en": "Rayo Vallecano plays against Athletic today."
         },
         {
-          "es": "Sevilla marca seis goles y Málaga marca uno.",
-          "en": "Sevilla scores six goals and Málaga scores one."
+          "es": "Athletic marca cinco goles en el partido.",
+          "en": "Athletic scores five goals in the match."
         },
         {
-          "es": "Sevilla gana el partido seis a uno.",
-          "en": "Sevilla wins the match six to one."
+          "es": "Athletic gana cinco a cero.",
+          "en": "Athletic wins five to zero."
         }
       ],
       "wordBank": [
         {
-          "es": "el gol",
-          "en": "the goal"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
-        },
-        {
-          "es": "ganar",
-          "en": "to win"
+          "es": "el partido",
+          "en": "the match"
         },
         {
           "es": "jugar",
           "en": "to play"
         },
         {
-          "es": "el partido",
-          "en": "the match"
+          "es": "marcar",
+          "en": "to score"
+        },
+        {
+          "es": "el gol",
+          "en": "the goal"
+        },
+        {
+          "es": "ganar",
+          "en": "to win"
         },
         {
           "es": "contra",
