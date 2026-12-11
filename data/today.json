@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "competition": "La Liga",
-  "generatedAt": "2026-12-10T22:11:00.421Z",
+  "generatedAt": "2026-12-11T23:02:10.693Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-12-09-rayo-vallecano-athletic",
-      "home": "Rayo Vallecano",
-      "away": "Athletic",
+      "id": "2026-12-11-elche-sevilla-fc",
+      "home": "Elche",
+      "away": "Sevilla FC",
       "score": {
         "home": 0,
-        "away": 5
+        "away": 0
       },
-      "matchday": 8,
+      "matchday": 16,
       "sentences": [
         {
-          "es": "Rayo Vallecano juega contra Athletic hoy.",
-          "en": "Rayo Vallecano plays against Athletic today."
+          "es": "El Elche juega contra el Sevilla.",
+          "en": "Elche plays against Sevilla."
         },
         {
-          "es": "Athletic marca cinco goles en el partido.",
-          "en": "Athletic scores five goals in the match."
+          "es": "Los dos equipos no marcan goles.",
+          "en": "The two teams do not score goals."
         },
         {
-          "es": "Athletic gana cinco a cero.",
-          "en": "Athletic wins five to zero."
+          "es": "El partido termina en empate.",
+          "en": "The match ends in a draw."
         }
       ],
       "wordBank": [
         {
-          "es": "el partido",
-          "en": "the match"
-        },
-        {
           "es": "jugar",
           "en": "to play"
-        },
-        {
-          "es": "marcar",
-          "en": "to score"
         },
         {
           "es": "el gol",
           "en": "the goal"
         },
         {
-          "es": "ganar",
-          "en": "to win"
+          "es": "marcar",
+          "en": "to score"
         },
         {
-          "es": "contra",
-          "en": "against"
+          "es": "el equipo",
+          "en": "the team"
+        },
+        {
+          "es": "el partido",
+          "en": "the match"
+        },
+        {
+          "es": "empate",
+          "en": "draw"
         }
       ]
     }
