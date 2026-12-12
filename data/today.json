@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-09",
   "competition": "La Liga",
-  "generatedAt": "2026-12-11T23:02:10.693Z",
+  "generatedAt": "2026-12-12T21:48:34.072Z",
   "source": "football-data.org + Anthropic API",
   "matches": [
     {
-      "id": "2026-12-11-elche-sevilla-fc",
-      "home": "Elche",
-      "away": "Sevilla FC",
+      "id": "2026-12-09-rayo-vallecano-athletic",
+      "home": "Rayo Vallecano",
+      "away": "Athletic",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 5
       },
-      "matchday": 16,
+      "matchday": 8,
       "sentences": [
         {
-          "es": "El Elche juega contra el Sevilla.",
-          "en": "Elche plays against Sevilla."
+          "es": "Rayo Vallecano juega contra Athletic hoy.",
+          "en": "Rayo Vallecano plays against Athletic today."
         },
         {
-          "es": "Los dos equipos no marcan goles.",
-          "en": "The two teams do not score goals."
+          "es": "Athletic marca cinco goles en el partido.",
+          "en": "Athletic scores five goals in the match."
         },
         {
-          "es": "El partido termina en empate.",
-          "en": "The match ends in a draw."
+          "es": "Athletic gana cinco a cero.",
+          "en": "Athletic wins five to zero."
         }
       ],
       "wordBank": [
         {
-          "es": "jugar",
-          "en": "to play"
+          "es": "el partido",
+          "en": "the match"
         },
         {
-          "es": "el gol",
-          "en": "the goal"
+          "es": "jugar",
+          "en": "to play"
         },
         {
           "es": "marcar",
           "en": "to score"
         },
         {
-          "es": "el equipo",
-          "en": "the team"
+          "es": "el gol",
+          "en": "the goal"
         },
         {
-          "es": "el partido",
-          "en": "the match"
+          "es": "ganar",
+          "en": "to win"
         },
         {
-          "es": "empate",
-          "en": "draw"
+          "es": "contra",
+          "en": "against"
         }
       ]
     }
